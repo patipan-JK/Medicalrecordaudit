@@ -13,12 +13,16 @@
    PICTURE: ตารางปุ่มหมวดขนาดใหญ่ (สิ่งที่ใช้งานจริง) อยู่บนสุดใต้หัวเรื่อง
    COLOUR/TYPE: แถบชมพูเข้ม สปสช./โปรแกรม MRA บนพื้นขาว ตัวหนังสือดำเข้ม · Sarabun
    LAYOUT: หัวแถบชมพู > สลับ IPD/OPD + ค้นหา > ปุ่มหมวด > หลักการให้คะแนน; หน้าหมวด = รายการเกณฑ์เรียงข้อ */
-:root{color-scheme:light dark;
- --bg:light-dark(#ffffff,#121014);--ink:light-dark(#1d1a1f,#f1edf2);--mut:light-dark(#5f5866,#b7aebb);
- --line:light-dark(#ece6ee,#2c2630);--card:light-dark(#fbf8fb,#1b171d);
- --pk:light-dark(#ad1457,#f48fb1);--pkbg:light-dark(#ad1457,#4a1230);--pksoft:light-dark(#fce4ec,#2e1622);
- --onpk:#fff;--amber:light-dark(#8a5a00,#f3c56b);--ambg:light-dark(#fff4dc,#2b2210)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;
+ --bg:#ffffff;--ink:#1d1a1f;--mut:#5f5866;
+ --line:#ece6ee;--card:#fbf8fb;
+ --pk:#ad1457;--pkbg:#ad1457;--pksoft:#fce4ec;
+ --onpk:#fff;--amber:#8a5a00;--ambg:#fff4dc}
+@media (prefers-color-scheme: dark){:root{color-scheme:dark;
+ --bg:#121014;--ink:#f1edf2;--mut:#b7aebb;
+ --line:#2c2630;--card:#1b171d;
+ --pk:#f48fb1;--pkbg:#4a1230;--pksoft:#2e1622;
+ --onpk:#fff;--amber:#f3c56b;--ambg:#2b2210}}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Sarabun,"Noto Sans Thai",sans-serif;overflow-x:clip}
 a{color:var(--pk)}
